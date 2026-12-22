@@ -14,7 +14,7 @@ const testimonials: { individuals: Testimonial[]; businesses: Testimonial[] } =
       {
         name: "John D",
         testimony:
-          "I recently started my own business, and YourBank has been instrumental in helping me set up my business accounts and secure the financing I needed. Their expert guidance and tailored solutions have been invaluable.",
+          "Opening my first checking and savings accounts with YourBank took just a few minutes. The team answered every question I had, and the low fees mean more of my paycheck stays with me.",
       },
       {
         name: "Emily G",

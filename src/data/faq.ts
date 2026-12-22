@@ -7,7 +7,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "How do I open an account with YourBank?",
     answer:
-      "Opening an account with YourBank is easy. Simply visit our website and click on the 'Open an Account' button. Follow the prompts, provide the required information, and complete the application process. If you have any questions or need assistance, our customer support team is available to help.",
+      "Opening an account with YourBank is easy. Simply visit our website and click on the 'Open Account' button. Follow the prompts, provide the required information, and complete the application process. If you have any questions or need assistance, our customer support team is available to help.",
   },
   {
     question: "What documents do I need to provide to apply for a loan?",
@@ -17,7 +17,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "How can I access my accounts online?",
     answer:
-      "Accessing your accounts online is simple and secure. Visit our website and click on the 'Login' button. Enter your username and password to access your accounts. If you haven't registered for online banking, click on the 'Enroll Now' button and follow the registration process. If you need assistance, our customer support team is available to guide you.",
+      "Accessing your accounts online is simple and secure. Visit our website and click on the 'Login' button. Enter your username and password to access your accounts. If you haven't registered for online banking, click on the 'Sign Up' button and follow the registration process. If you need assistance, our customer support team is available to guide you.",
   },
   {
     question: "Are my transactions and personal information secure?",

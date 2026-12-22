@@ -4,7 +4,10 @@ import Icon from "../global/Icon";
 
 const JobOpenings = () => {
   return (
-    <section className="max-w-screen-xl mx-auto px-6 py-24">
+    <section
+      id="job-openings"
+      className="max-w-screen-xl mx-auto px-6 py-24 scroll-mt-8"
+    >
       <div>
         <h2 className="font-medium text-[28px] md:text-[38px] text-green text-center md:text-left">
           Job Openings

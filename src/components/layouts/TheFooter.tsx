@@ -25,7 +25,7 @@ const TheFooter = () => {
   const contacts = [
     {
       icon: "message",
-      text: "hello@skillbirdge.com",
+      text: "support@yourbank.com",
     },
     {
       icon: "phone",

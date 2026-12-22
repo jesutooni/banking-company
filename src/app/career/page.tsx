@@ -20,8 +20,8 @@ const CareerPage = () => {
       <CallToAction
         heading="Start your Career with & YourBank today!"
         description="Join a team that's redefining banking through innovation, integrity, and customer care. Explore our open roles and grow your career with people who are passionate about making a difference."
-        buttonText="Open Account"
-        href="/auth/register"
+        buttonText="View Open Roles"
+        href="/career#job-openings"
       />
     </main>
   );

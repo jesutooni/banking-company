@@ -16,5 +16,5 @@ export interface IconProps {
 
 export interface InputProps {
   placeholder: string;
-  icon?: string
+  type?: "text" | "email" | "password";
 }

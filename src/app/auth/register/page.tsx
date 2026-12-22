@@ -13,12 +13,12 @@ const Register = () => {
         <div className="max-w-2xl mx-auto grid md:grid-cols-2 gap-6">
           <Input placeholder="Enter First Name" />
           <Input placeholder="Enter Last Name" />
-          <Input placeholder="Enter your Email" />
-          <Input placeholder="Password" icon="eye" />
+          <Input type="email" placeholder="Enter your Email" />
+          <Input type="password" placeholder="Password" />
         </div>
         <div className="space-y-6 max-w-[404px] mx-auto mt-6 md:mt-[30px]">
           <Button size="full">Sign Up</Button>
-          <Button size="full" theme="secondary">
+          <Button size="full" theme="secondary" href="/auth/login">
             Login
           </Button>
         </div>

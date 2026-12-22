@@ -11,15 +11,15 @@ const Login = () => {
     >
       <div>
         <div className="max-w-2xl mx-auto grid md:grid-cols-2 gap-6 mb-6 md:mb-[30px]">
-          <Input placeholder="Enter your Email" />
-          <Input placeholder="Password" icon="eye" />
+          <Input type="email" placeholder="Enter your Email" />
+          <Input type="password" placeholder="Password" />
         </div>
         <Link href="#" className="text-white underline text-base">
           Forgot Password?
         </Link>
         <div className="space-y-6 max-w-[404px] mx-auto mt-6 md:mt-[30px]">
           <Button size="full">Login</Button>
-          <Button size="full" theme="secondary">
+          <Button size="full" theme="secondary" href="/auth/register">
             Sign Up
           </Button>
         </div>
