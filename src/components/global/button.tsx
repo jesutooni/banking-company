@@ -11,6 +11,7 @@ const Button: React.FC<ButtonProps> = ({
   size = "sm",
   children,
   href,
+  onClick,
 }) => {
   const router = useRouter();
   const themes = {
@@ -27,7 +28,10 @@ const Button: React.FC<ButtonProps> = ({
     <button
       className={`${themes[theme]} ${sizes[size]} rounded-full font-normal text-center`}
       disabled={disabled || loading}
-      onClick={() => href && router.push(href)}
+      onClick={() => {
+        onClick?.();
+        if (href) router.push(href);
+      }}
     >
       {loading ? (
         <SyncLoader color="#fff" loading={loading} size={8} />

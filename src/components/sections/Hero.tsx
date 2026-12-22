@@ -23,9 +23,14 @@ const Hero = ({ teaser, heading, description, image }: HeroInfo) => {
         <div className="bg-grey-10 p-6 md:p-10 lg:p-14 rounded-[20px] md:rounded-tl-[20px] md:rounded-tr-none md:rounded-br-[60px] md:rounded-bl-[20px] max-w-[658px] absolute   md:top-10 md:left-10 z-20 text-center md:text-left">
           <p className="text-sm md:text-lg text-white">{teaser}</p>
           <h2 className="text-white font-medium text-[28px] md:text-4xl lg:text-5xl leading-9 md:leading-10 lg:leading-[62px]">
-            {headings[0]}
-            <br />
-            <span className=" text-green">{headings[1]}</span>
+            {headings.map((text, index) => (
+              <span key={index}>
+                {index === 1 && headings.length === 2 && <br />}
+                <span className={index % 2 === 1 ? "text-green" : undefined}>
+                  {text}
+                </span>
+              </span>
+            ))}
           </h2>
           <p className="text-grey-70 mt-3.5 md:mt-5 text-sm md:text-base font-light leading-5 md:leading-6">
             {description}

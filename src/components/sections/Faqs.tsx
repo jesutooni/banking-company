@@ -1,6 +1,18 @@
+"use client";
+
+import { useState } from "react";
 import faqs from "@/data/faq";
+import Button from "../global/button";
+import Icon from "../global/Icon";
+
+// Number of FAQs shown before "Load All FAQ's" is clicked.
+const INITIAL_COUNT = 4;
 
 const Faqs = () => {
+  const [showAll, setShowAll] = useState(false);
+  const collapsed = !showAll && faqs.length > INITIAL_COUNT;
+  const visibleFaqs = collapsed ? faqs.slice(0, INITIAL_COUNT) : faqs;
+
   return (
     <section className="max-w-screen-xl mx-auto px-6 py-14">
       <div>
@@ -13,11 +25,28 @@ const Faqs = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-[50px] md:mt-[60px]">
-        {faqs.map((faq) => (
+      <div
+        className={`grid grid-cols-1 md:grid-cols-2 gap-5 mt-[50px] md:mt-[60px] ${
+          collapsed
+            ? "[mask-image:linear-gradient(to_bottom,black_55%,transparent)]"
+            : ""
+        }`}
+      >
+        {visibleFaqs.map((faq) => (
           <FaqCard key={faq.question} faq={faq} />
         ))}
       </div>
+
+      {collapsed && (
+        <div className="flex justify-center -mt-6 relative z-10">
+          <Button theme="secondary" onClick={() => setShowAll(true)}>
+            <span className="flex items-center gap-1.5">
+              Load All FAQ&apos;s
+              <Icon name="chevron-down" alt="" size={1.6} />
+            </span>
+          </Button>
+        </div>
+      )}
     </section>
   );
 };

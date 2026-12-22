@@ -5,6 +5,7 @@ export interface ButtonProps {
   size?: "sm" | "lg" | "full";
   children: React.ReactNode;
   href?: string
+  onClick?: () => void;
 }
 
 export interface IconProps {
